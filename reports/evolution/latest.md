@@ -1,6 +1,6 @@
 # MIi Bounded Evolution Loop
 
-- Generated UTC: 2026-11-30T00:50:41.940468+00:00
+- Generated UTC: 2026-11-30T10:38:46.138706+00:00
 - Cycles: 7/7
 - Hard-task definitions: 38
 - PASS / FAIL / TIMEOUT / ERROR: 7 / 0 / 0 / 0
@@ -9,12 +9,12 @@
 
 | Cycle | Check | Status | Seconds | Exit |
 |---:|---|---|---:|---:|
-| 1 | dataset_integrity | PASS | 0.032162 | 0 |
-| 2 | hard_task_catalog_integrity | PASS | 0.031413 | 0 |
-| 3 | source_compile | PASS | 0.034398 | 0 |
-| 4 | tiny_cpu_training | PASS | 0.046794 | 0 |
-| 5 | virtual_compute_smoke | PASS | 0.038516 | 0 |
-| 6 | persona_panel_integrity | PASS | 0.03823 | 0 |
-| 7 | psychology_task_schema | PASS | 0.023693 | 0 |
+| 1 | dataset_integrity | PASS | 0.023379 | 0 |
+| 2 | hard_task_catalog_integrity | PASS | 0.023081 | 0 |
+| 3 | source_compile | PASS | 0.02563 | 0 |
+| 4 | tiny_cpu_training | PASS | 0.03573 | 0 |
+| 5 | virtual_compute_smoke | PASS | 0.027824 | 0 |
+| 6 | persona_panel_integrity | PASS | 0.028018 | 0 |
+| 7 | psychology_task_schema | PASS | 0.01755 | 0 |
 
 This report validates only these bounded runner checks. The hard-task catalog remains planned until task-specific verifiers and independent reviews pass.
