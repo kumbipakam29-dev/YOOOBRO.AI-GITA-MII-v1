@@ -1,9 +1,9 @@
 {
   "schema_version": "miilab.hourly-report.v2",
-  "generated_at": "2026-12-29T21:16:12.764415+00:00",
+  "generated_at": "2026-12-30T01:57:02.956437+00:00",
   "repository": "kumbipakam29-dev/YOOOBRO.AI-GITA-MII-v1",
-  "commit_sha": "dc7ae47668ea91babcc7352fd2e2e84b52d80d46",
-  "workflow_run_id": "52615444647",
+  "commit_sha": "f6325410dd06673acd08ada5826f49ef646571c2",
+  "workflow_run_id": "52658688695",
   "report_type": "BEST_EFFORT_HOURLY_STATUS_AND_REALITY_GATE",
   "test_step_outcome": "success",
   "reality_gate_step_outcome": "success",
